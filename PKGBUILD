@@ -1,6 +1,6 @@
 # Maintainer: MicLeh <micleh at proton dot me>
 pkgname=gitdesktop
-pkgver=0.8.0
+pkgver=0.18.0
 pkgrel=1
 pkgdesc="AI-native, keyboard-first Git desktop client (built from source)"
 arch=('x86_64')

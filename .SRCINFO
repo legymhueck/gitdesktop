@@ -1,6 +1,6 @@
 pkgbase = gitdesktop
 	pkgdesc = AI-native, keyboard-first Git desktop client (built from source)
-	pkgver = 0.8.0
+	pkgver = 0.18.0
 	pkgrel = 1
 	url = https://github.com/theBGuy/GitDesktop
 	arch = x86_64
@@ -21,7 +21,7 @@ pkgbase = gitdesktop
 	conflicts = gitdesktop-bin
 	options = !lto
 	options = !debug
-	source = gitdesktop-0.8.0.tar.gz::https://github.com/theBGuy/GitDesktop/archive/refs/tags/v0.8.0.tar.gz
+	source = gitdesktop-0.18.0.tar.gz::https://github.com/theBGuy/GitDesktop/archive/refs/tags/v0.18.0.tar.gz
 	sha256sums = SKIP
 
 pkgname = gitdesktop
